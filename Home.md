@@ -12,3 +12,6 @@ For getting information from quests, tasks and rewards:
 - [IQuest](/crafttweaker/questobjects/IQuest.md)  
 - [ITask](/crafttweaker/questobjects/ITask.md)  
 - [IReward](/crafttweaker/questobjects/IReward.md)  
+
+Also here's some scripting examples:  
+- [Examples](https://github.com/Blue-Beaker/QuestsTweaker/tree/master/Examples)  
