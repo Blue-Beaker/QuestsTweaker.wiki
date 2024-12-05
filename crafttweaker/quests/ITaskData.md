@@ -11,7 +11,7 @@ Gets the ITaskData instance for the player.
 ### ZenGetters
 |Getter|Method|Type|
 |------|------|----|
-|task|getTask()|[ITask](../questobjects/ITask.md)|
+|task|getTask()|[ITask](ITask)|
 |progress|getProgress()|long|
 |maxProgress|getMaxProgress()|long|
 |relativeProgress|getRelativeProgress()|int|

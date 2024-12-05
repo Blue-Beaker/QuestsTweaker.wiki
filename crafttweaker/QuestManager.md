@@ -24,6 +24,8 @@ events.onPlayerPickupItem(function(event as crafttweaker.event.PlayerPickupItemE
 });
 ```
 
+For more control over tasks, see [ITaskData](ITaskData).
+
 ### Static Methods  
 
 Adds progress to the given task for the given player.  

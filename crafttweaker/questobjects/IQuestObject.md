@@ -3,9 +3,9 @@
 import mods.queststweaker.questobjects.IQuestObject;
 ```
 ### Interface Extensions
-[ITask](ITask.md)
-[IReward](IReward.md)
-[IQuest](IQuest.md)
+[ITask](ITask)
+[IReward](IReward)
+[IQuest](IQuest)
 ### ZenGetters
 |Getter|Method|Type|
 |------|------|----|
