@@ -15,3 +15,6 @@ For getting information from quests, tasks and rewards:
 
 Also here's some scripting examples:  
 - [Examples](https://github.com/Blue-Beaker/QuestsTweaker/tree/master/Examples)  
+
+For hot reload, use ZenUtils's ScriptReloading feature. This mod has supported it since 1.1.2:  
+- [ScriptReloading](https://github.com/friendlyhj/ZenUtils/wiki/ScriptReloading)  
