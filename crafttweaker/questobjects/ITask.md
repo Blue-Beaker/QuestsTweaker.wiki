@@ -1,6 +1,6 @@
 ## ITask
 ```
-import mods.queststweaker.questobjects.ITask;
+import mods.questtweaker.questobjects.ITask;
 ```
 ITask extends [IQuestObject](IQuestObject), so methods and getter/setters from that class are also available.  
 ### ZenGetters

@@ -1,6 +1,6 @@
 ## ITaskData
 ```
-mods.queststweaker.quests.ITaskData
+mods.questtweaker.quests.ITaskData
 ```
 ### Static Methods
 Gets the ITaskData instance for the player.

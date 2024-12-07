@@ -1,6 +1,6 @@
 ## IQuest
 ```
-import mods.queststweaker.questobjects.IQuest;
+import mods.questtweaker.questobjects.IQuest;
 ```
 IQuest extends [IQuestObject](IQuestObject), so methods and getter/setters from that class are also available.  
 ### ZenGetters

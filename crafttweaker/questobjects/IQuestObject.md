@@ -1,6 +1,6 @@
 ## IQuestObject
 ```
-import mods.queststweaker.questobjects.IQuestObject;
+import mods.questtweaker.questobjects.IQuestObject;
 ```
 ### Interface Extensions
 [ITask](ITask)
