@@ -13,6 +13,10 @@ For getting information from quests, tasks and rewards:
 - [ITask](ITask)  
 - [IReward](IReward)  
 
+For using features in quests editor and item filters, check these:
+- [Editor Objects](EditorObjects)
+- [Item Filters](ItemFilters)
+
 Also here's some scripting examples:  
 - [Examples](https://github.com/Blue-Beaker/QuestsTweaker/tree/master/Examples)  
 

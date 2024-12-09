@@ -2,7 +2,7 @@
 ```
 import mods.questtweaker.FunctionManager;
 ```
-Add a new function to use with this mod's 'Function' tasks and rewards:  
+Add a new function to use with this mod's ['Function' tasks and rewards](EditorObjects):  
 ```
 FunctionManager.addFunction(string functionID, function(IPlayer) -> long);
 ```  
